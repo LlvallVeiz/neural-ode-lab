@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neural-ode-lab"
+version = "0.1.0"
+description = "Neural ODE from scratch: MLP dynamics, RK4 solver, manual backprop through the solver (NumPy only)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+preview = ["matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
